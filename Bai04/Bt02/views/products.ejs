@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>WEBSITE TRA CỨU SẢN PHẨM</h1>
+    <p>Nguyễn Anh Quân - CĐ-CNTT18A</p>
+  </header>
+
+  <nav>
+    <a href="/products">Trang chủ</a>
+    <a href="/products">Danh sách sản phẩm</a>
+  </nav>
+
+  <main>
+    <h2><%= title %></h2>
+
+    <section class="search-box">
+      <form action="/search" method="GET">
+        <input
+          type="text"
+          name="name"
+          placeholder="Nhập tên sản phẩm..."
+          value="<%= typeof keyword !== 'undefined' ? keyword : '' %>"
+        >
+        <button type="submit">Tìm kiếm</button>
+      </form>
+
+      <form action="/filter" method="GET">
+        <input
+          type="number"
+          name="maxPrice"
+          placeholder="Nhập giá tối đa..."
+          min="0"
+          required
+        >
+        <button type="submit">Lọc theo giá</button>
+      </form>
+    </section>
+
+    <% if (products.length > 0) { %>
+
+      <p class="result-count">
+        Tìm thấy <strong><%= products.length %></strong> sản phẩm
+      </p>
+
+      <div class="product-list">
+        <% products.forEach(product => { %>
+
+          <div class="product-card">
+
+            <img
+              src="<%= product.image %>"
+              alt="<%= product.name %>"
+              class="product-image"
+              onerror="this.src='https://placehold.co/400x300?text=Product'"
+            >
+
+            <h3><%= product.name %></h3>
+
+            <p>
+              Mã sản phẩm:
+              SP<%= String(product.id).padStart(3, '0') %>
+            </p>
+
+            <p>Danh mục: <%= product.category %></p>
+
+            <p class="price">
+              <%= product.price.toLocaleString('vi-VN') %> VNĐ
+            </p>
+
+            <a
+              class="detail-button"
+              href="/products/<%= product.id %>"
+            >
+              Xem chi tiết
+            </a>
+
+          </div>
+
+        <% }) %>
+      </div>
+
+    <% } else { %>
+
+      <div class="empty">
+        <h3>Không tìm thấy sản phẩm!</h3>
+        <p>Vui lòng thử lại với tên sản phẩm hoặc mức giá khác.</p>
+        <a href="/products">Quay lại danh sách</a>
+      </div>
+
+    <% } %>
+
+  </main>
+
+  <footer>
+    <p>© 2026 - Website tra cứu sản phẩm | Nguyễn Anh Quân</p>
+  </footer>
+
+</body>
+</html>

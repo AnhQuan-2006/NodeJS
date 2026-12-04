@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết sản phẩm</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>CHI TIẾT SẢN PHẨM</h1>
+    <p>Nguyễn Anh Quân - CĐ-CNTT18A</p>
+  </header>
+
+  <nav>
+    <a href="/products">Trang chủ</a>
+    <a href="/products">Danh sách sản phẩm</a>
+  </nav>
+
+  <main>
+
+    <div class="detail-card">
+
+      <img
+        src="<%= product.image %>"
+        alt="<%= product.name %>"
+        class="detail-image"
+        onerror="this.src='https://placehold.co/600x400?text=Product'"
+      >
+
+      <h2><%= product.name %></h2>
+
+      <p>
+        <strong>Mã sản phẩm:</strong>
+        SP<%= String(product.id).padStart(3, '0') %>
+      </p>
+
+      <p>
+        <strong>Tên sản phẩm:</strong>
+        <%= product.name %>
+      </p>
+
+      <p>
+        <strong>Giá sản phẩm:</strong>
+        <span class="price">
+          <%= product.price.toLocaleString('vi-VN') %> VNĐ
+        </span>
+      </p>
+
+      <p>
+        <strong>Danh mục:</strong>
+        <%= product.category %>
+      </p>
+
+      <a href="/products" class="detail-button">
+        Quay lại danh sách
+      </a>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 - Nguyễn Anh Quân</p>
+  </footer>
+
+</body>
+</html>
