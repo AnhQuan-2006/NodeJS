@@ -4,8 +4,6 @@
 
 - **Họ và tên:** Nguyễn Anh Quân
 - **Lớp:** CĐ-CNTT18A
-- **Tên bài thực hành:** Bt02 – Xây dựng website tra cứu sản phẩm
-- **Công nghệ sử dụng:** Node.js, Express.js, EJS, HTML, CSS, JavaScript.
 
 ## 2. Giới thiệu
 
