@@ -158,38 +158,6 @@ Chèn hình ảnh vào README:
 
 <img width="291" height="407" alt="image" src="https://github.com/user-attachments/assets/965cf0f4-56ca-4825-a121-31c9ec7a0500" />
 
-## 10. Triển khai website lên hosting miễn phí
-
-Sử dụng nền tảng Render để triển khai ứng dụng Express.js.
-
-Các bước thực hiện:
-
-1. Đưa mã nguồn dự án lên GitHub.
-2. Truy cập https://render.com và đăng nhập.
-3. Chọn tạo Web Service mới.
-4. Kết nối với repository GitHub chứa dự án.
-5. Chọn thư mục dự án `Bai04/Bt03` nếu repository có cấu trúc thư mục lồng nhau.
-6. Thiết lập lệnh cài đặt:
-
-```bash
-npm install
-```
-
-7. Thiết lập lệnh khởi chạy:
-
-```bash
-npm start
-```
-
-8. Tiến hành triển khai và chờ Render hoàn tất.
-9. Mở đường dẫn website được Render cung cấp để kiểm tra.
-10. Truy cập mục Logs trên Render để theo dõi nhật ký truy cập khi người dùng sử dụng website.
-
-**Đường dẫn website sau khi triển khai:**
-
-```text
-[Dán URL Render của bạn vào đây]
-```
 
 ## 11. Kết luận
 
