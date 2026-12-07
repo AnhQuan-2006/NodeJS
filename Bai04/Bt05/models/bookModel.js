@@ -1,83 +1,84 @@
+
 let books = [
   {
-    code: 'S001',
-    name: 'Dế Mèn Phiêu Lưu Ký',
-    author: 'Tô Hoài',
+    code: 'S011',
+    name: 'Cho Tôi Xin Một Vé Đi Tuổi Thơ',
+    author: 'Nguyễn Nhật Ánh',
     category: 'Văn học',
-    year: 1941,
-    quantity: 12
-  },
-  {
-    code: 'S002',
-    name: 'Tuổi Thơ Dữ Dội',
-    author: 'Phùng Quán',
-    category: 'Văn học',
-    year: 1988,
-    quantity: 8
-  },
-  {
-    code: 'S003',
-    name: 'Lập Trình JavaScript Cơ Bản',
-    author: 'Nguyễn Văn Ba',
-    category: 'Công nghệ',
-    year: 2022,
-    quantity: 15
-  },
-  {
-    code: 'S004',
-    name: 'Nhà Giả Kim',
-    author: 'Paulo Coelho',
-    category: 'Tiểu thuyết',
-    year: 1988,
-    quantity: 10
-  },
-  {
-    code: 'S005',
-    name: 'Đắc Nhân Tâm',
-    author: 'Dale Carnegie',
-    category: 'Kỹ năng sống',
-    year: 1936,
-    quantity: 20
-  },
-  {
-    code: 'S006',
-    name: 'Clean Code',
-    author: 'Robert C. Martin',
-    category: 'Công nghệ',
     year: 2008,
-    quantity: 7
+    quantity: 14
   },
   {
-    code: 'S007',
-    name: 'Harry Potter và Hòn Đá Phù Thủy',
-    author: 'J. K. Rowling',
-    category: 'Fantasy',
-    year: 1997,
+    code: 'S012',
+    name: 'Mắt Biếc',
+    author: 'Nguyễn Nhật Ánh',
+    category: 'Tiểu thuyết',
+    year: 1990,
     quantity: 9
   },
   {
-    code: 'S008',
-    name: 'Tôi Thấy Hoa Vàng Trên Cỏ Xanh',
-    author: 'Nguyễn Nhật Ánh',
+    code: 'S013',
+    name: 'Số Đỏ',
+    author: 'Vũ Trọng Phụng',
     category: 'Văn học',
-    year: 2010,
-    quantity: 11
+    year: 1936,
+    quantity: 7
   },
   {
-    code: 'S009',
-    name: 'Đời Thay Đổi Khi Chúng Ta Thay Đổi',
-    author: 'Andrew Matthews',
-    category: 'Kỹ năng sống',
-    year: 1988,
+    code: 'S014',
+    name: 'Lão Hạc',
+    author: 'Nam Cao',
+    category: 'Truyện ngắn',
+    year: 1943,
+    quantity: 12
+  },
+  {
+    code: 'S015',
+    name: 'Bố Già',
+    author: 'Mario Puzo',
+    category: 'Tiểu thuyết',
+    year: 1969,
     quantity: 6
   },
   {
-    code: 'S010',
-    name: 'The Pragmatic Programmer',
-    author: 'Andrew Hunt và David Thomas',
-    category: 'Công nghệ',
-    year: 1999,
+    code: 'S016',
+    name: 'Không Gia Đình',
+    author: 'Hector Malot',
+    category: 'Văn học thiếu nhi',
+    year: 1878,
+    quantity: 10
+  },
+  {
+    code: 'S017',
+    name: 'Đi Tìm Lẽ Sống',
+    author: 'Viktor E. Frankl',
+    category: 'Tâm lý học',
+    year: 1946,
+    quantity: 8
+  },
+  {
+    code: 'S018',
+    name: 'Những Người Khốn Khổ',
+    author: 'Victor Hugo',
+    category: 'Tiểu thuyết',
+    year: 1862,
     quantity: 5
+  },
+  {
+    code: 'S019',
+    name: 'Tư Duy Nhanh Và Chậm',
+    author: 'Daniel Kahneman',
+    category: 'Tâm lý học',
+    year: 2011,
+    quantity: 11
+  },
+  {
+    code: 'S020',
+    name: 'Tuần Làm Việc 4 Giờ',
+    author: 'Timothy Ferriss',
+    category: 'Kỹ năng sống',
+    year: 2007,
+    quantity: 13
   }
 ];
 
