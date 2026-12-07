@@ -125,35 +125,38 @@ Chèn hình ảnh vào README:
 
 ### 9.1. Trang chủ
 
-![Trang chủ](./images/trang-chu.png)
+<img width="1600" height="768" alt="image" src="https://github.com/user-attachments/assets/25c51ee4-43f6-4c0e-803f-65d3981901cf" />
+
 
 ### 9.2. Trang tin tức
 
-![Trang tin tức](./images/trang-tin-tuc.png)
+<img width="1597" height="770" alt="image" src="https://github.com/user-attachments/assets/16a51818-90b3-488d-9aec-edc1fa9c59e9" />
+
 
 ### 9.3. Trang đăng nhập quản trị
 
-![Đăng nhập quản trị](./images/dang-nhap-quan-tri.png)
+<img width="1594" height="759" alt="image" src="https://github.com/user-attachments/assets/5d0bf004-0b4c-4005-84a9-727da46bf6a4" />
+
 
 ### 9.4. Trang quản trị
 
-![Trang quản trị](./images/trang-quan-tri.png)
+<img width="1600" height="765" alt="image" src="https://github.com/user-attachments/assets/e1d01501-9855-46d4-8ed2-8fadf31b25e3" />
+
 
 ### 9.5. Trang thống kê truy cập
 
-![Thống kê truy cập](./images/thong-ke.png)
+<img width="1598" height="770" alt="image" src="https://github.com/user-attachments/assets/d72c3ee4-b784-43b7-bc96-def47481f1d6" />
+
 
 ### 9.6. Kiểm tra lỗi 403
 
-![Lỗi 403](./images/loi-403.png)
+<img width="1600" height="698" alt="image" src="https://github.com/user-attachments/assets/dda8bc16-55c8-4d4d-8c0e-ebda3423ad06" />
 
-### 9.7. Kiểm tra lỗi 404
 
-![Lỗi 404](./images/loi-404.png)
 
-### 9.8. Nhật ký máy chủ
+### 9.7. Nhật ký máy chủ
 
-![Server Logs](./images/server-logs.png)
+<img width="291" height="407" alt="image" src="https://github.com/user-attachments/assets/965cf0f4-56ca-4825-a121-31c9ec7a0500" />
 
 ## 10. Triển khai website lên hosting miễn phí
 
