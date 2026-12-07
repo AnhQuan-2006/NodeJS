@@ -49,18 +49,7 @@ Bt05/
 │
 ├── public/
 │   └── style.css
-│
-├── images/
-│   ├── danh-sach-sach.png
-│   ├── chi-tiet-sach.png
-│   ├── them-sach.png
-│   ├── sua-sach.png
-│   ├── xoa-sach.png
-│   ├── tim-kiem-sach.png
-│   ├── kiem-tra-du-lieu.png
-│   ├── xu-ly-loi-404.png
-│   ├── terminal-server.png
-│   └── kiem-thu-3-ban.png
+
 │
 └── README.md
 ```
@@ -135,104 +124,44 @@ Thực hiện kiểm tra các chức năng xem danh sách, xem chi tiết, thêm
 
 ### 8.1. Giao diện danh sách sách
 
-![Danh sách sách](./images/danh-sach-sach.png)
+<img width="1564" height="780" alt="image" src="https://github.com/user-attachments/assets/477902a7-51d8-4ec3-a214-1810afb3c679" />
+
 
 ### 8.2. Giao diện chi tiết sách
 
-![Chi tiết sách](./images/chi-tiet-sach.png)
+<img width="1462" height="787" alt="image" src="https://github.com/user-attachments/assets/fca71138-8d35-4329-b3f9-ca1628fcd5b6" />
+
 
 ### 8.3. Giao diện thêm sách
 
-![Thêm sách](./images/them-sach.png)
+!<img width="1552" height="745" alt="image" src="https://github.com/user-attachments/assets/d1a38d50-292e-43dc-a83a-60a3c8a29f65" />
 
-### 8.4. Giao diện cập nhật sách
 
-![Sửa sách](./images/sua-sach.png)
+### 8.4. Kết quả xóa sách
 
-### 8.5. Kết quả xóa sách
+<img width="1461" height="287" alt="image" src="https://github.com/user-attachments/assets/cc60d979-adf6-44f0-ad0a-adfb9d3bdf98" />
 
-![Xóa sách](./images/xoa-sach.png)
 
-### 8.6. Chức năng tìm kiếm sách
+### 8.5. Chức năng tìm kiếm sách
 
-![Tìm kiếm sách](./images/tim-kiem-sach.png)
+<img width="1548" height="597" alt="image" src="https://github.com/user-attachments/assets/f769f42d-e6e0-4d0b-a55b-3faea66f8ba3" />
 
-### 8.7. Kiểm tra dữ liệu đầu vào
 
-![Kiểm tra dữ liệu](./images/kiem-tra-du-lieu.png)
+### 8.6. Kiểm tra dữ liệu đầu vào
 
-### 8.8. Middleware xử lý lỗi
+<img width="1429" height="349" alt="image" src="https://github.com/user-attachments/assets/3e8d5327-7501-4f9a-a6a0-cf5023a9ffcc" />
 
-![Xử lý lỗi 404](./images/xu-ly-loi-404.png)
 
-### 8.9. Kết quả chạy Server trên Terminal
+### 8.7. Middleware xử lý lỗi
 
-![Terminal Server](./images/terminal-server.png)
+<img width="1512" height="536" alt="image" src="https://github.com/user-attachments/assets/cb7f93be-78ff-494f-b853-3be7cf7ed729" />
 
-## 9. Kiểm thử ứng dụng với 3 bạn học
 
-Chia sẻ ứng dụng cho ít nhất 3 bạn học để kiểm tra các chức năng và ghi nhận phản hồi.
+### 8.8. Kết quả chạy Server trên Terminal
 
-| Người kiểm thử | Nội dung kiểm thử | Kết quả |
-|---|---|---|
-| Bạn học 1 | Kiểm tra chức năng thêm sách và xem chi tiết | Điền kết quả thực tế |
-| Bạn học 2 | Kiểm tra chức năng sửa và xóa sách | Điền kết quả thực tế |
-| Bạn học 3 | Kiểm tra tìm kiếm và dữ liệu không hợp lệ | Điền kết quả thực tế |
+<img width="516" height="239" alt="image" src="https://github.com/user-attachments/assets/e110239c-79d7-46ea-90de-1b316f66779a" />
 
-### Phản hồi và cải tiến
 
-Ghi nhận các góp ý của người kiểm thử, sửa lỗi và cải tiến giao diện, chức năng để ứng dụng hoạt động tốt hơn.
-
-**Lưu ý:** Cập nhật nội dung bảng theo kết quả kiểm thử thực tế và bổ sung ảnh minh chứng nếu có.
-
-## 10. Hướng dẫn triển khai website lên Render
-
-### Bước 1: Đưa mã nguồn lên GitHub
-
-Đưa toàn bộ mã nguồn thư mục `Bt05` lên repository GitHub `NodeJS`, bên trong thư mục `Bai04/Bt05`.
-
-### Bước 2: Tạo Web Service trên Render
-
-- Truy cập: https://render.com/
-- Đăng nhập tài khoản.
-- Chọn **New → Web Service**.
-- Kết nối với repository GitHub chứa mã nguồn.
-
-### Bước 3: Cấu hình triển khai
-
-Nếu repository gốc là `NodeJS`, cấu hình như sau:
-
-| Nội dung | Giá trị |
-|---|---|
-| Root Directory | `Bai04/Bt05` |
-| Build Command | `npm install` |
-| Start Command | `npm start` |
-
-### Bước 4: Triển khai ứng dụng
-
-Chọn **Deploy Web Service** và chờ Render cài đặt thư viện, khởi chạy ứng dụng.
-
-### Bước 5: Truy cập website
-
-Sau khi triển khai thành công, Render sẽ cung cấp đường dẫn website.
-
-**Link ứng dụng đã triển khai:**
-
-```text
-Dán đường link Render của bạn tại đây
-```
-
-### Bước 6: Cập nhật ứng dụng
-
-Khi chỉnh sửa mã nguồn, sử dụng các lệnh:
-
-```bash
-git add .
-git commit -m "Cap nhat website quan ly thu vien"
-git push
-```
-
-Render sẽ nhận thay đổi từ GitHub và triển khai phiên bản mới.
 
 ## 11. Kết luận
 
