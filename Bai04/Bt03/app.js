@@ -166,40 +166,59 @@ app.get('/news', (req, res) => {
       'Tin tức',
       `
         <section class="card">
-          <h2>Tin tức mới nhất</h2>
+          <h2>TIN TỨC CÔNG NGHỆ MỚI NHẤT</h2>
 
           <article class="news-item">
-            <h3>1. Giới thiệu về Express.js</h3>
+            <h3>1. Trí tuệ nhân tạo đang thay đổi thế giới</h3>
             <p>
-              Express.js là một framework của Node.js,
-              hỗ trợ xây dựng ứng dụng web và API nhanh chóng,
-              đơn giản và linh hoạt.
+              Trí tuệ nhân tạo (AI) đang được ứng dụng rộng rãi
+              trong giáo dục, y tế, kinh doanh và đời sống.
+              Công nghệ này giúp tự động hóa công việc,
+              xử lý dữ liệu nhanh chóng và hỗ trợ con người
+              đưa ra quyết định hiệu quả hơn.
             </p>
+            <small>Chủ đề: Công nghệ AI</small>
           </article>
 
           <article class="news-item">
-            <h3>2. Vai trò của Middleware</h3>
+            <h3>2. Công nghệ bảo mật thông tin ngày càng quan trọng</h3>
             <p>
-              Middleware là các hàm trung gian được thực thi
-              trong quá trình xử lý yêu cầu HTTP.
-              Middleware có thể kiểm tra dữ liệu,
-              ghi nhật ký và kiểm soát quyền truy cập.
+              Trong thời đại số, dữ liệu cá nhân và thông tin
+              doanh nghiệp cần được bảo vệ an toàn.
+              Các hệ thống bảo mật giúp ngăn chặn truy cập trái phép,
+              phát hiện nguy cơ tấn công và bảo vệ dữ liệu người dùng.
             </p>
+            <small>Chủ đề: An toàn thông tin</small>
           </article>
 
           <article class="news-item">
-            <h3>3. Giám sát hoạt động website</h3>
+            <h3>3. Node.js trở thành nền tảng phổ biến trong phát triển web</h3>
             <p>
-              Việc ghi nhật ký truy cập giúp người quản trị
-              theo dõi thời gian, phương thức và đường dẫn
-              mà người dùng truy cập trên website.
+              Node.js cho phép lập trình viên sử dụng JavaScript
+              để xây dựng ứng dụng phía máy chủ.
+              Kết hợp với Express.js, việc tạo website,
+              xây dựng API và quản lý yêu cầu HTTP trở nên thuận tiện hơn.
             </p>
+            <small>Chủ đề: Lập trình web</small>
           </article>
+
+          <article class="news-item">
+            <h3>4. Điện toán đám mây hỗ trợ lưu trữ và triển khai ứng dụng</h3>
+            <p>
+              Điện toán đám mây giúp người dùng lưu trữ dữ liệu,
+              quản lý máy chủ và triển khai website trên Internet.
+              Các nền tảng hosting trực tuyến giúp lập trình viên
+              dễ dàng đưa sản phẩm của mình đến với nhiều người dùng.
+            </p>
+            <small>Chủ đề: Điện toán đám mây</small>
+          </article>
+
         </section>
       `
     )
   );
 });
+
 
 // ==========================================
 // 3. TRANG ĐĂNG NHẬP QUẢN TRỊ
