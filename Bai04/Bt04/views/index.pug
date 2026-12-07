@@ -1,0 +1,72 @@
+
+extends layout
+
+block content
+  section.card
+    h2 Nhập thông tin học tập
+    p Vui lòng nhập đầy đủ thông tin để tính điểm trung bình.
+
+    if error
+      .error-message= error
+
+    form(action="/tinh-diem", method="POST")
+      .form-group
+        label(for="hoTen") Họ và tên sinh viên
+        input(
+          type="text"
+          id="hoTen"
+          name="hoTen"
+          placeholder="Nhập họ và tên"
+          value=formData.hoTen
+          required
+        )
+
+      .form-group
+        label(for="diemThuongXuyen") Điểm thường xuyên (20%)
+        input(
+          type="number"
+          id="diemThuongXuyen"
+          name="diemThuongXuyen"
+          min="0"
+          max="10"
+          step="0.1"
+          placeholder="Nhập điểm từ 0 đến 10"
+          value=formData.diemThuongXuyen
+          required
+        )
+
+      .form-group
+        label(for="diemGiuaKy") Điểm giữa kỳ (30%)
+        input(
+          type="number"
+          id="diemGiuaKy"
+          name="diemGiuaKy"
+          min="0"
+          max="10"
+          step="0.1"
+          placeholder="Nhập điểm từ 0 đến 10"
+          value=formData.diemGiuaKy
+          required
+        )
+
+      .form-group
+        label(for="diemCuoiKy") Điểm cuối kỳ (50%)
+        input(
+          type="number"
+          id="diemCuoiKy"
+          name="diemCuoiKy"
+          min="0"
+          max="10"
+          step="0.1"
+          placeholder="Nhập điểm từ 0 đến 10"
+          value=formData.diemCuoiKy
+          required
+        )
+
+      button(type="submit") Tính điểm trung bình
+      button(type="reset" class="reset-button") Làm mới
+
+  section.card
+    h2 Công thức tính điểm
+    p Điểm trung bình = Điểm thường xuyên × 20% + Điểm giữa kỳ × 30% + Điểm cuối kỳ × 50%.
+    p Thang điểm áp dụng: từ 0 đến 10.

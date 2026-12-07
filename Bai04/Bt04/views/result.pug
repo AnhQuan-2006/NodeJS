@@ -1,0 +1,45 @@
+
+extends layout
+
+block content
+  section.card.result-card
+    h2 KẾT QUẢ HỌC TẬP
+
+    .student-name
+      span Họ và tên:
+      strong= hoTen
+
+    h3 Bảng điểm chi tiết
+
+    table
+      thead
+        tr
+          th Nội dung
+          th Điểm
+          th Trọng số
+
+      tbody
+        tr
+          td Điểm thường xuyên
+          td= diemTX
+          td 20%
+
+        tr
+          td Điểm giữa kỳ
+          td= diemGK
+          td 30%
+
+        tr
+          td Điểm cuối kỳ
+          td= diemCK
+          td 50%
+
+    .result-box
+      p Điểm trung bình
+      h2= diemTrungBinh
+
+    .classification
+      p Xếp loại học tập
+      h2= xepLoai
+
+    a.button(href="/") Quay lại nhập điểm

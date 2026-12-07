@@ -1,0 +1,9 @@
+
+extends layout
+
+block content
+  section.card.error-page
+    h2 Có lỗi xảy ra!
+    .error-code= statusCode
+    p= message
+    a.button(href="/") Quay về trang chủ

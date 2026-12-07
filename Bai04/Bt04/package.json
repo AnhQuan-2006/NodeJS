@@ -1,0 +1,14 @@
+
+{
+  "name": "bt04-tinh-diem-hoc-tap",
+  "version": "1.0.0",
+  "description": "Ung dung tinh diem hoc tap su dung Express va Pug",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pug": "^3.0.3"
+  }
+}
