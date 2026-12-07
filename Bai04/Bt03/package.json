@@ -1,0 +1,13 @@
+{
+  "name": "bt03-giam-sat-truy-cap",
+  "version": "1.0.0",
+  "description": "He thong giam sat truy cap su dung Express.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-session": "^1.19.0"
+  }
+}
