@@ -129,64 +129,27 @@ images/
 
 ### 8.1. Giao diện nhập điểm
 
-![Giao diện nhập điểm](./images/giao-dien-nhap-diem.png)
+<img width="1600" height="813" alt="image" src="https://github.com/user-attachments/assets/2c9806a5-a13c-4f83-ae46-f8319d7d08ed" />
+
 
 ### 8.2. Nhập thông tin sinh viên
 
-![Nhập thông tin sinh viên](./images/nhap-thong-tin-sinh-vien.png)
+<img width="621" height="295" alt="image" src="https://github.com/user-attachments/assets/3cd52382-edf6-43d2-8185-3c92f4184e2e" />
+
 
 ### 8.3. Kết quả tính điểm và xếp loại
 
-![Kết quả tính điểm](./images/ket-qua-tinh-diem.png)
+<img width="620" height="291" alt="image" src="https://github.com/user-attachments/assets/98db5d92-f0cd-43e0-aac4-6c32b9aff362" />
+
 
 ### 8.4. Kiểm tra dữ liệu đầu vào
 
-![Kiểm tra dữ liệu](./images/kiem-tra-du-lieu.png)
+<img width="655" height="143" alt="image" src="https://github.com/user-attachments/assets/9b336959-5ca1-4016-90fb-e481c009d205" />
+
 
 ### 8.5. Middleware xử lý lỗi
 
-![Xử lý lỗi](./images/xu-ly-loi.png)
+<img width="1193" height="610" alt="image" src="https://github.com/user-attachments/assets/786ca5f5-828e-4824-9297-4ae807667ffa" />
 
-## 9. Triển khai ứng dụng lên hosting miễn phí
 
-Sử dụng nền tảng Render để triển khai ứng dụng Express.js.
-
-Các bước thực hiện:
-
-**Bước 1:** Đưa mã nguồn dự án lên GitHub.
-
-**Bước 2:** Truy cập trang https://render.com và đăng nhập tài khoản.
-
-**Bước 3:** Chọn tạo Web Service mới và kết nối với repository GitHub chứa dự án.
-
-**Bước 4:** Cấu hình thông tin triển khai:
-
-- **Root Directory:** `Bai04/Bt04` nếu repository NodeJS chứa các thư mục lồng nhau.
-- **Build Command:**
-
-```bash
-npm install
-```
-
-- **Start Command:**
-
-```bash
-npm start
-```
-
-**Bước 5:** Nhấn Deploy để bắt đầu triển khai ứng dụng.
-
-**Bước 6:** Sau khi triển khai thành công, mở đường dẫn Render cung cấp để kiểm tra ứng dụng.
-
-**Bước 7:** Cập nhật mã nguồn trên GitHub, thực hiện một thay đổi nhỏ trong giao diện hoặc nội dung ứng dụng, sau đó commit và push lên GitHub.
-
-Render sẽ nhận diện thay đổi từ GitHub và triển khai lại ứng dụng.
-
-**Bước 8:** Truy cập lại website để kiểm tra phiên bản đã được cập nhật.
-
-### Đường dẫn ứng dụng đã triển khai
-
-```text
-[Dán đường dẫn Render thực tế của bạn vào đây]
-```
 
