@@ -1,0 +1,9 @@
+extends layout
+
+block content
+  .error-container
+    .error-icon ⚠️
+    h1= statusCode
+    h2 Có lỗi xảy ra
+    p= message
+    a.btn.btn-primary(href="/books") Quay về trang chủ

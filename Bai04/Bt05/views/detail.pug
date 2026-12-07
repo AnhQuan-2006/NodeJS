@@ -1,0 +1,49 @@
+extends layout
+
+block content
+  .page-heading
+    div
+      h1 Chi tiết sách
+      p Thông tin đầy đủ của quyển sách
+    a.btn.btn-light(href="/books") ← Quay lại
+
+  .detail-card
+    .detail-header
+      span.book-icon 📖
+      div
+        h2= book.name
+        p Mã sách: #{book.code}
+
+    .detail-grid
+      .detail-item
+        span Tên sách
+        strong= book.name
+
+      .detail-item
+        span Mã sách
+        strong= book.code
+
+      .detail-item
+        span Tác giả
+        strong= book.author
+
+      .detail-item
+        span Thể loại
+        strong= book.category
+
+      .detail-item
+        span Năm xuất bản
+        strong= book.year
+
+      .detail-item
+        span Số lượng
+        strong= book.quantity
+
+    .detail-actions
+      a.btn.btn-primary(href=`/books/${book.code}/edit`) Cập nhật sách
+      form(
+        action=`/books/${book.code}/delete`
+        method="POST"
+        onsubmit="return confirm('Bạn có chắc chắn muốn xóa sách này?')"
+      )
+        button.btn.btn-danger(type="submit") Xóa sách

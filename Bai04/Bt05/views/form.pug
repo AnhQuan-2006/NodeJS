@@ -1,0 +1,88 @@
+extends layout
+
+block content
+  .form-container
+    .form-heading
+      h1= heading
+      p Vui lòng nhập đầy đủ thông tin sách.
+
+    if error
+      .alert-error
+        strong Lỗi: 
+        span= error
+
+    form.book-form(action=action method="POST")
+      .form-group
+        label(for="code") Mã sách
+        input(
+          type="text"
+          id="code"
+          name="code"
+          value=book ? book.code : ''
+          placeholder="Ví dụ: S011"
+          required
+        )
+
+      .form-group
+        label(for="name") Tên sách
+        input(
+          type="text"
+          id="name"
+          name="name"
+          value=book ? book.name : ''
+          placeholder="Nhập tên sách"
+          required
+        )
+
+      .form-group
+        label(for="author") Tác giả
+        input(
+          type="text"
+          id="author"
+          name="author"
+          value=book ? book.author : ''
+          placeholder="Nhập tên tác giả"
+          required
+        )
+
+      .form-group
+        label(for="category") Thể loại
+        input(
+          type="text"
+          id="category"
+          name="category"
+          value=book ? book.category : ''
+          placeholder="Ví dụ: Văn học, Công nghệ..."
+          required
+        )
+
+      .form-row
+        .form-group
+          label(for="year") Năm xuất bản
+          input(
+            type="number"
+            id="year"
+            name="year"
+            min="1"
+            max=new Date().getFullYear()
+            value=book ? book.year : ''
+            placeholder="Ví dụ: 2024"
+            required
+          )
+
+        .form-group
+          label(for="quantity") Số lượng
+          input(
+            type="number"
+            id="quantity"
+            name="quantity"
+            min="0"
+            step="1"
+            value=book ? book.quantity : ''
+            placeholder="Ví dụ: 10"
+            required
+          )
+
+      .form-actions
+        button.btn.btn-primary(type="submit") Lưu thông tin
+        a.btn.btn-light(href="/books") Hủy

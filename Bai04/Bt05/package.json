@@ -1,0 +1,14 @@
+
+{
+  "name": "bt05-quan-ly-thu-vien",
+  "version": "1.0.0",
+  "description": "Website quản lý thư viện sử dụng Express và mô hình MVC",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pug": "^3.0.3"
+  }
+}
