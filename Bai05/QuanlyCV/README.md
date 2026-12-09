@@ -7,21 +7,8 @@
 - **Tên bài tập:** Xây dựng RESTful API quản lý công việc cá nhân
 - **Công nghệ sử dụng:** Node.js, Express.js, MongoDB, Postman
 
-## 2. Giới thiệu bài tập
 
-Xây dựng RESTful API quản lý công việc cá nhân bằng Node.js và Express.js, sử dụng MongoDB để lưu trữ dữ liệu.
-
-API cho phép người dùng thực hiện các chức năng:
-- Lấy danh sách công việc.
-- Xem chi tiết công việc theo ID.
-- Thêm công việc mới.
-- Cập nhật thông tin công việc.
-- Xóa công việc.
-- Lọc công việc theo trạng thái.
-- Lọc công việc theo mức độ ưu tiên.
-- Kiểm tra dữ liệu đầu vào và xử lý lỗi.
-
-## 3. Công nghệ sử dụng
+## 2. Công nghệ sử dụng
 
 - Node.js
 - Express.js
@@ -31,7 +18,7 @@ API cho phép người dùng thực hiện các chức năng:
 - Visual Studio Code
 
 
-## 5. Cài đặt và chạy chương trình
+## 3. Cài đặt và chạy chương trình
 
 ### Bước 1: Cài đặt thư viện
 
@@ -79,31 +66,10 @@ Khi chạy thành công, Terminal hiển thị thông báo Server đang hoạt �
 http://localhost:3000/api/tasks
 ```
 
-## 6. Các API đã xây dựng
 
-| Phương thức | Đường dẫn | Chức năng |
-|---|---|---|
-| GET | `/api/tasks` | Lấy danh sách công việc |
-| GET | `/api/tasks/:id` | Xem chi tiết công việc |
-| POST | `/api/tasks` | Thêm công việc |
-| PUT | `/api/tasks/:id` | Cập nhật công việc |
-| DELETE | `/api/tasks/:id` | Xóa công việc |
-| GET | `/api/tasks?status=completed` | Lọc theo trạng thái |
-| GET | `/api/tasks?priority=high` | Lọc theo mức độ ưu tiên |
+## 4. Kết quả kiểm thử API bằng Postman
 
-## 7. Các trường dữ liệu công việc
-
-| Tên trường | Ý nghĩa |
-|---|---|
-| `title` | Tên công việc |
-| `description` | Mô tả công việc |
-| `deadline` | Thời hạn hoàn thành |
-| `priority` | Mức độ ưu tiên: low, medium, high |
-| `status` | Trạng thái: pending, in_progress, completed |
-
-## 8. Kết quả kiểm thử API bằng Postman
-
-### 8.1. Lấy danh sách công việc (GET)
+### 4.1. Lấy danh sách công việc (GET)
 
 **URL:**
 ```text
@@ -112,9 +78,9 @@ http://localhost:3000/api/tasks
 
 **Hình ảnh minh chứng:**
 
-![GET danh sách công việc](./images/get-tasks.png)
+<img width="1110" height="895" alt="image" src="https://github.com/user-attachments/assets/ef8c8a72-f0b8-4858-a2aa-3c74cdb15a38" />
 
-### 8.2. Xem chi tiết công việc (GET)
+### 4.2. Xem chi tiết công việc (GET)
 
 **URL:**
 ```text
@@ -123,9 +89,10 @@ http://localhost:3000/api/tasks/ID_CONG_VIEC
 
 **Hình ảnh minh chứng:**
 
-![GET chi tiết công việc](./images/get-task-detail.png)
+<img width="1100" height="831" alt="image" src="https://github.com/user-attachments/assets/d7237fa6-0844-4d50-b16d-c1b464fd7f00" />
 
-### 8.3. Thêm công việc mới (POST)
+
+### 4.3. Thêm công việc mới (POST)
 
 **URL:**
 ```text
@@ -146,28 +113,23 @@ http://localhost:3000/api/tasks
 
 **Hình ảnh minh chứng:**
 
-![POST thêm công việc](./images/post-task.png)
+<img width="1087" height="832" alt="image" src="https://github.com/user-attachments/assets/05350bae-5421-4585-a2e8-016c89f2de63" />
 
-### 8.4. Cập nhật công việc (PUT)
+
+### 4.4. Cập nhật công việc (PUT)
 
 **URL:**
 ```text
 http://localhost:3000/api/tasks/ID_CONG_VIEC
 ```
 
-**Body JSON mẫu:**
-
-```json
-{
-    "status": "completed"
-}
-```
 
 **Hình ảnh minh chứng:**
 
-![PUT cập nhật công việc](./images/put-task.png)
+<img width="1116" height="872" alt="image" src="https://github.com/user-attachments/assets/78b5080c-e31f-4b7c-811e-ad89bcbbea9e" />
 
-### 8.5. Xóa công việc (DELETE)
+
+### 4.5. Xóa công việc (DELETE)
 
 **URL:**
 ```text
@@ -176,9 +138,10 @@ http://localhost:3000/api/tasks/ID_CONG_VIEC
 
 **Hình ảnh minh chứng:**
 
-![DELETE xóa công việc](./images/delete-task.png)
+<img width="1091" height="815" alt="image" src="https://github.com/user-attachments/assets/d189df9d-a2f9-4f54-a0d1-2dbbd1ffa809" />
 
-### 8.6. Lọc công việc theo trạng thái
+
+### 4.6. Lọc công việc theo trạng thái
 
 **URL:**
 ```text
@@ -187,9 +150,10 @@ http://localhost:3000/api/tasks?status=completed
 
 **Hình ảnh minh chứng:**
 
-![Lọc công việc theo trạng thái](./images/filter-status.png)
+<img width="1102" height="738" alt="image" src="https://github.com/user-attachments/assets/02149da1-5e4d-446d-ac1a-666d1649a94e" />
 
-### 8.7. Lọc công việc theo mức độ ưu tiên
+
+### 4.7. Lọc công việc theo mức độ ưu tiên
 
 **URL:**
 ```text
@@ -200,34 +164,36 @@ http://localhost:3000/api/tasks?priority=high
 
 ![Lọc công việc theo mức độ ưu tiên](./images/filter-priority.png)
 
-### 8.8. Kiểm tra dữ liệu không hợp lệ
+### 4.8. Kiểm tra dữ liệu không hợp lệ
 
 Thử gửi dữ liệu không hợp lệ để kiểm tra chức năng xác thực dữ liệu đầu vào.
 
 **Hình ảnh minh chứng:**
 
-![Kiểm tra dữ liệu không hợp lệ](./images/invalid-data.png)
+<img width="1137" height="904" alt="image" src="https://github.com/user-attachments/assets/b784bef0-f9e2-41db-955b-7d0ae9a7c0a9" />
 
-### 8.9. Kiểm tra ID không hợp lệ
+
+### 4.9. Kiểm tra ID không hợp lệ
 
 **Hình ảnh minh chứng:**
 
-![Kiểm tra ID không hợp lệ](./images/invalid-id.png)
+<img width="1096" height="633" alt="image" src="https://github.com/user-attachments/assets/b194f129-db0e-4f23-9473-d9528f10b659" />
 
-## 9. Kết quả chạy chương trình
+
+## 5. Kết quả chạy chương trình
 
 Hình ảnh minh chứng Server khởi động thành công trong Terminal:
 
-![Server chạy thành công](./images/server-running.png)
+<img width="389" height="116" alt="image" src="https://github.com/user-attachments/assets/8ff5367c-670e-4e11-9a59-19b93e1a7eeb" />
+
 
 Hình ảnh minh chứng dữ liệu được lưu trong MongoDB:
 
-![Dữ liệu MongoDB](./images/mongodb-data.png)
+<img width="1762" height="862" alt="image" src="https://github.com/user-attachments/assets/dbe23e33-7ff1-4f46-857f-fc23d1a77d96" />
 
-## 10. Kết luận
+
+## 6. Kết luận
 
 Sau khi hoàn thành bài tập, em đã xây dựng được RESTful API quản lý công việc cá nhân bằng Node.js, Express.js và MongoDB.
 
 Các chức năng thêm, xem, cập nhật, xóa và lọc công việc đã được xây dựng. API được kiểm thử bằng Postman, hỗ trợ trả về dữ liệu JSON và các mã trạng thái HTTP phù hợp.
-
-Qua bài tập, em hiểu rõ hơn về cách xây dựng RESTful API theo mô hình MVC, kết nối cơ sở dữ liệu MongoDB và kiểm thử API bằng Postman.
