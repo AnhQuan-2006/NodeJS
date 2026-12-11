@@ -1,0 +1,15 @@
+{
+  "name": "userapp",
+  "version": "1.0.0",
+  "description": "Ung dung quan ly nguoi dung voi Express va MongoDB",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.22.3",
+    "mongodb": "^6.22.0",
+    "pug": "^3.0.3"
+  }
+}
