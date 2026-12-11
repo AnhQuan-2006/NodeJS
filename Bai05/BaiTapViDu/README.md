@@ -17,26 +17,6 @@ Xây dựng ứng dụng web hướng máy chủ sử dụng Node.js, Express.js
 - Pug
 - Body-parser
 
-## 3. Cấu trúc thư mục
-
-```text
-UserApp/
-├── models/
-│   └── User.js
-├── controllers/
-│   └── userController.js
-├── routes/
-│   └── userRoutes.js
-├── views/
-│   └── user-list.pug
-├── images/
-│   ├── giao-dien.png
-│   ├── them-nguoi-dung.png
-│   └── xoa-nguoi-dung.png
-├── app.js
-├── package.json
-└── README.md
-```
 
 ## 4. Chức năng chính
 
@@ -50,14 +30,17 @@ UserApp/
 
 ### 5.1. Giao diện danh sách người dùng
 
+<img width="463" height="286" alt="image" src="https://github.com/user-attachments/assets/42c5594a-0c72-4501-b422-a1c80360c74c" />
 
 
 ### 5.2. Kết quả thêm người dùng
 
+<img width="541" height="404" alt="image" src="https://github.com/user-attachments/assets/78a3b7a5-a959-496b-99e6-c6984c3c0fca" />
 
 
 ### 5.3. Kết quả sau xóa người dùng
 
+<img width="487" height="287" alt="image" src="https://github.com/user-attachments/assets/3f7a06af-c9c3-4567-a4e4-57c5d34eeb3a" />
 
 
 ## 6. Cài đặt và chạy chương trình
